@@ -1,0 +1,6 @@
+{
+  "name": "Ghaitsa Kesyafa Syahlarana — Digital Portfolio",
+  "description": "Portfolio pribadi Ghaitsa Kesyafa Syahlarana, mahasiswa S1 Sistem Informasi Universitas Komputama Cilacap, dilengkapi formulir kontak langsung ke email.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
